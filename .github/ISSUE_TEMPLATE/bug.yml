@@ -1,0 +1,27 @@
+name: Ошибка / Bug
+description: Что-то не работает, неверная цена, лагает
+title: "[Ошибка] "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось? / What happened?
+      description: Что ты делал и что увидел. Можно перетащить сюда снимок экрана.
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Если дело в предмете, какой это предмет? / Which item?
+      placeholder: "AK-47 | Redline (Field-Tested)"
+  - type: input
+    id: version
+    attributes:
+      label: Версия Skinolio / Version
+      description: Настройки, внизу справа
+      placeholder: "0.1.2"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Сообщение видят все. Не пиши сюда пароли и личные данные.
